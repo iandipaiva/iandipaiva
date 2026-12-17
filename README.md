@@ -4,6 +4,8 @@
 ##### Estudante de Análise e Desenvolvimento de Sistemas com foco em análise de dados. Conhecimento em Python, SQL, Excel, Power BI, análise exploratória de dados e manipulação de bases de dados. Perfil analítico, orientado à resolução de problemas e aprendizado contínuo em tecnologias para área de dados.
 
 
+
+
 <div style="display: inline_block">
   <img align="center" alt="Python" height="40" width="40" src="https://github.com/BruceFonseca/ferramentas/blob/main/Python-logo-notext.svg.png?raw=true">
   <img align="center" alt="SQL" height="40" width="40" src="https://github.com/BruceFonseca/ferramentas/blob/main/logo.png?raw=true">
